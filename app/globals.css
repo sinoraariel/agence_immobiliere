@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  /* Couleurs de la marque */
+  --color-primary: #0051c5;
+  --color-primary-dark: #032871;
+  --color-primary-light: #e6eefa;
+  --color-accent: #fb7808;
+  --color-accent-dark: #c85a00;
+
+  /* Neutres */
+  --color-ink: #0f172a;
+  --color-muted: #64748b;
+  --color-surface: #f8fafc;
+  --color-line: #e2e8f0;
+}
+
+body {
+  @apply bg-white text-ink antialiased;
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
